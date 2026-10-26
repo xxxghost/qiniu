@@ -1,1 +1,1 @@
-(https://x.qiniu.com/project/Freedom/paoku1)
+https://xbuilder.com/project/xhjz031/paoku
